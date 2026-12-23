@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1339231230D6007F003DD6B9 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 1339231130D6007F003DD6B9 /* FirebaseAuth */; };
+		1339231430D6007F003DD6B9 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 1339231330D6007F003DD6B9 /* FirebaseCore */; };
+		1339231630D6007F003DD6B9 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 1339231530D6007F003DD6B9 /* FirebaseFirestore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		13B4219430CF632B00B2B90A /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -29,12 +35,131 @@
 		13B4219D30CF632B00B2B90A /* VeloraUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VeloraUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		13B4218630CF632900B2B90A /* Velora */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Velora;
-			sourceTree = "<group>";
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		13B421C530CF654B00B2B90A /* Exceptions for "Velora" folder in "Velora" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				App/alletSessionView.swift,
+				App/MainTabView.swift,
+				App/VeloraApp.swift,
+				Assets.xcassets,
+				ContentView.swift,
+				Core/Components/AmbientBackground.swift,
+				Core/Components/AppLockGate.swift,
+				Core/Components/FloatingTabView.swift,
+				Core/Motion/cardMotionManager.swift,
+				Core/Navigation/AppTab.swift,
+				Core/Theme/AppColors.swift,
+				Core/Theme/CardStyle.swift,
+				Features/Analytics/Analytics.swift,
+				Features/Authentication/AuthField.swift,
+				Features/Authentication/AuthFlowView.swift,
+				Features/Authentication/EmailVerificationView.swift,
+				Features/Authentication/LoginView.swift,
+				Features/Authentication/RegisterView.swift,
+				Features/Cards/CardsView.swift,
+				Features/Home/Activity/ActivityView.swift,
+				Features/Home/Activity/TransactionDetailView.swift,
+				Features/Home/Components/BalanceView.swift,
+				Features/Home/Components/BankCardView.swift,
+				Features/Home/Components/CardBackView.swift,
+				Features/Home/Components/CardDetailsView.swift,
+				Features/Home/Components/CardFlipEffect.swift,
+				Features/Home/Components/CardFrostOverlay.swift,
+				Features/Home/Components/CardPattern.swift,
+				Features/Home/Components/CardQuickActions.swift,
+				Features/Home/Components/CardReflection.swift,
+				Features/Home/Components/CardWalletView.swift,
+				Features/Home/Components/HomeHeader.swift,
+				Features/Home/Components/RecentTransactionsView.swift,
+				Features/Home/Components/TransactionRow.swift,
+				Features/Home/HomeView.swift,
+				Features/Home/Payments/PaymentsSheet.swift,
+				Features/Profile/AppLockSettingView.swift,
+				Features/Profile/ProfileView.swift,
+				"GoogleService-Info.plist",
+				Models/BankCard.swift,
+				Models/BankTransactions.swift,
+				Models/NotificationCenterView.swift,
+				Models/NotificationRow.swift,
+				Models/OnboardingPage.swift,
+				Models/VeloraNotification.swift,
+				Models/WalletAccount.swift,
+				Models/WalletMetrics.swift,
+				Onboarding/OnboardingPageView.swift,
+				Onboarding/OnboardingView.swift,
+				Services/AuthService.swift,
+				Services/AuthViewModel.swift,
+				Services/DeviceAuthService.swift,
+				Services/WalletService.swift,
+				Services/WalletStore.swift,
+			);
+			target = 13B4218330CF632900B2B90A /* Velora */;
 		};
+		13B421C630CF654B00B2B90A /* Exceptions for "Velora" folder in "VeloraTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				App/alletSessionView.swift,
+				App/MainTabView.swift,
+				App/VeloraApp.swift,
+				Assets.xcassets,
+				ContentView.swift,
+				Core/Components/AmbientBackground.swift,
+				Core/Components/AppLockGate.swift,
+				Core/Components/FloatingTabView.swift,
+				Core/Motion/cardMotionManager.swift,
+				Core/Navigation/AppTab.swift,
+				Core/Theme/AppColors.swift,
+				Core/Theme/CardStyle.swift,
+				Features/Analytics/Analytics.swift,
+				Features/Authentication/AuthField.swift,
+				Features/Authentication/AuthFlowView.swift,
+				Features/Authentication/EmailVerificationView.swift,
+				Features/Authentication/LoginView.swift,
+				Features/Authentication/RegisterView.swift,
+				Features/Cards/CardsView.swift,
+				Features/Home/Activity/ActivityView.swift,
+				Features/Home/Activity/TransactionDetailView.swift,
+				Features/Home/Components/BalanceView.swift,
+				Features/Home/Components/BankCardView.swift,
+				Features/Home/Components/CardBackView.swift,
+				Features/Home/Components/CardDetailsView.swift,
+				Features/Home/Components/CardFlipEffect.swift,
+				Features/Home/Components/CardFrostOverlay.swift,
+				Features/Home/Components/CardPattern.swift,
+				Features/Home/Components/CardQuickActions.swift,
+				Features/Home/Components/CardReflection.swift,
+				Features/Home/Components/CardWalletView.swift,
+				Features/Home/Components/HomeHeader.swift,
+				Features/Home/Components/RecentTransactionsView.swift,
+				Features/Home/Components/TransactionRow.swift,
+				Features/Home/HomeView.swift,
+				Features/Home/Payments/PaymentsSheet.swift,
+				Features/Profile/AppLockSettingView.swift,
+				Features/Profile/ProfileView.swift,
+				"GoogleService-Info.plist",
+				Info.plist,
+				Models/BankCard.swift,
+				Models/BankTransactions.swift,
+				Models/NotificationCenterView.swift,
+				Models/NotificationRow.swift,
+				Models/OnboardingPage.swift,
+				Models/VeloraNotification.swift,
+				Models/WalletAccount.swift,
+				Models/WalletMetrics.swift,
+				Onboarding/OnboardingPageView.swift,
+				Onboarding/OnboardingView.swift,
+				Services/AuthService.swift,
+				Services/AuthViewModel.swift,
+				Services/DeviceAuthService.swift,
+				Services/WalletService.swift,
+				Services/WalletStore.swift,
+			);
+			target = 13B4219230CF632B00B2B90A /* VeloraTests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
 		13B4219630CF632B00B2B90A /* VeloraTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = VeloraTests;
@@ -45,6 +170,15 @@
 			path = VeloraUITests;
 			sourceTree = "<group>";
 		};
+		13B421C030CF654B00B2B90A /* Velora */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				13B421C530CF654B00B2B90A /* Exceptions for "Velora" folder in "Velora" target */,
+				13B421C630CF654B00B2B90A /* Exceptions for "Velora" folder in "VeloraTests" target */,
+			);
+			path = Velora;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -52,6 +186,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1339231430D6007F003DD6B9 /* FirebaseCore in Frameworks */,
+				1339231230D6007F003DD6B9 /* FirebaseAuth in Frameworks */,
+				1339231630D6007F003DD6B9 /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -75,7 +212,7 @@
 		13B4217B30CF632900B2B90A = {
 			isa = PBXGroup;
 			children = (
-				13B4218630CF632900B2B90A /* Velora */,
+				13B421C030CF654B00B2B90A /* Velora */,
 				13B4219630CF632B00B2B90A /* VeloraTests */,
 				13B421A030CF632B00B2B90A /* VeloraUITests */,
 				13B4218530CF632900B2B90A /* Products */,
@@ -107,11 +244,11 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				13B4218630CF632900B2B90A /* Velora */,
-			);
 			name = Velora;
 			packageProductDependencies = (
+				1339231130D6007F003DD6B9 /* FirebaseAuth */,
+				1339231330D6007F003DD6B9 /* FirebaseCore */,
+				1339231530D6007F003DD6B9 /* FirebaseFirestore */,
 			);
 			productName = Velora;
 			productReference = 13B4218430CF632900B2B90A /* Velora.app */;
@@ -132,6 +269,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				13B4219630CF632B00B2B90A /* VeloraTests */,
+				13B421C030CF654B00B2B90A /* Velora */,
 			);
 			name = VeloraTests;
 			packageProductDependencies = (
@@ -195,6 +333,9 @@
 			);
 			mainGroup = 13B4217B30CF632900B2B90A;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1339231030D6007F003DD6B9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 13B4218530CF632900B2B90A /* Products */;
 			projectDirPath = "";
@@ -325,6 +466,7 @@
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				OTHER_LDFLAGS = "-ObjC";
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -379,6 +521,7 @@
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
+				OTHER_LDFLAGS = "-ObjC";
 				SWIFT_COMPILATION_MODE = wholemodule;
 			};
 			name = Release;
@@ -390,10 +533,12 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2Y28NUSM8L;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Velora/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -432,10 +577,12 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2Y28NUSM8L;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Velora/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -605,6 +752,35 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1339231030D6007F003DD6B9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.3.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1339231130D6007F003DD6B9 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1339231030D6007F003DD6B9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		1339231330D6007F003DD6B9 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1339231030D6007F003DD6B9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		1339231530D6007F003DD6B9 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1339231030D6007F003DD6B9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 13B4217C30CF632900B2B90A /* Project object */;
 }
